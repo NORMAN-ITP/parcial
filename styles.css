@@ -1,0 +1,31 @@
+:root {
+  color-scheme: light;
+}
+
+body {
+  font-family: 'Segoe UI', T sans-serif;
+  background: linear-gradient(135deg, #f8fbff 0%, #eef4ff 100%);
+  color: #14213d;
+}
+
+.hero-section {
+  background: radial-gradient(circle at top left, rgba(13, 110, 253, 0.14), transparent 40%);
+}
+
+.card {
+  border-radius: 1rem;
+}
+
+.img-fluid {
+  object-fit: cover;
+  height: 360px;
+  width: 100%;
+}
+
+.invalid-feedback {
+  display: block;
+}
+
+.table-responsive {
+  border-radius: 0.75rem;
+}
