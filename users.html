@@ -4,10 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
-      name="description"
-      content="Visualiza la lista de usuarios registrados y consulta los datos almacenados."
+      name="description"."
     />
-    <title>Usuarios Registrados</title>
+    <title>Clientes del Supermercado</title>
     <link
       href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
       rel="stylesheet"
@@ -17,13 +16,10 @@
   <body>
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm">
       <div class="container">
-        <span class="navbar-brand fw-bold">RegistroApp</span>
+        <span class="navbar-brand fw-bold">SuperMercado</span>
         <div class="ms-auto d-flex gap-2">
           <button class="btn btn-outline-light" type="button" onclick="window.location.href='index.html'">
             Inicio
-          </button>
-          <button class="btn btn-primary" type="button" onclick="window.location.href='users.html'">
-            Ver usuarios
           </button>
         </div>
       </div>
@@ -32,18 +28,18 @@
     <main class="container py-5">
       <section class="d-flex justify-content-between align-items-center flex-wrap gap-3 mb-4">
         <div>
-          <h1 class="h2 fw-bold">Usuarios registrados</h1>
-          <p class="text-muted mb-0">Consulta la información de todos los usuarios que han completado el formulario.</p>
+          <h1 class="h2 fw-bold">Clientes registrados</h1>
+          <p class="text-muted mb-0">Consulta la información de los clientes que han completado el registro en tu supermercado.</p>
         </div>
-        <button class="btn btn-primary" type="button" onclick="window.location.href='index.html'">
-          Registrar otro usuario
+        <button class="btn btn-success" type="button" onclick="window.location.href='index.html'">
+          Registrar otro cliente
         </button>
       </section>
 
       <div class="card shadow-sm border-0">
         <div class="card-body">
           <div id="emptyState" class="alert alert-info mb-0 d-none" role="status">
-            Aún no hay usuarios registrados. Completa el formulario desde la página de inicio para comenzar.
+            Aún no hay clientes registrados. Completa el formulario desde la página de inicio para comenzar.
           </div>
           <div class="table-responsive">
             <table class="table align-middle mb-0 d-none" id="usersTable">
@@ -64,6 +60,6 @@
       </div>
     </main>
 
-    <script src="app.js"></script>
+    <script src="users.js"></script>
   </body>
 </html>

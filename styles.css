@@ -3,22 +3,30 @@
 }
 
 body {
-  font-family: 'Segoe UI', T sans-serif;
-  background: linear-gradient(135deg, #f8fbff 0%, #eef4ff 100%);
-  color: #14213d;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background: #2f4f4f !important;
 }
 
 .hero-section {
-  background: radial-gradient(circle at top left, rgba(13, 110, 253, 0.14), transparent 40%);
+  background: #ffffff;
+  padding: 2rem 0;
 }
 
 .card {
-  border-radius: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #ddd;
 }
 
 .img-fluid {
   object-fit: cover;
-  height: 360px;
+  height: 300px;
   width: 100%;
 }
 
@@ -27,5 +35,5 @@ body {
 }
 
 .table-responsive {
-  border-radius: 0.75rem;
+  border-radius: 0.25rem;
 }
